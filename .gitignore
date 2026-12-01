@@ -1,0 +1,13 @@
+# dataset je prevelik za GitHub (limit je 100 MB po fajlu)
+SDWPF_dataset/
+*.csv
+*.parquet
+*.zip
+
+# privremeni fajl koji Word pravi dok je dokument otvoren
+~$*
+
+.ipynb_checkpoints/
+__pycache__/
+.DS_Store
+.vscode/
